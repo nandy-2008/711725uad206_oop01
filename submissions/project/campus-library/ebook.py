@@ -11,3 +11,9 @@ class EBook(Item):
 
     def __repr__(self):
         return f"EBook({self.title!r}, {self.author!r}, {self.size})"
+
+    def borrow(self):
+        return True
+
+    def loan_days(self):
+        return 7
