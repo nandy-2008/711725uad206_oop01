@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T10:42:32Z",
+  "generated_at": "2026-12-17T10:45:51Z",
   "installation_id": "c1f373bf-6486-420d-89a5-2ace270000ca",
   "integrity_flags": [],
-  "log_head_hash": "376160c1db78d6cb40a13e9974265c1ae82e4db59098228f8ffbe0babf4d56ce",
-  "log_head_seq": 130,
-  "previous_commit": "d81f5af8e229b1b9664deb429b4d959889741f6a",
-  "previous_snapshot_hash": "ab586d35f398fc501432fec9f9608f2639682886736f099a977a5136d65827c3",
+  "log_head_hash": "d5c5ec8c2058b7b58294d5172433abfb49ce16a0d40ab5033ff4ad800900d587",
+  "log_head_seq": 132,
+  "previous_commit": "b447db43b48eedec8302c8d50c09df788383c760",
+  "previous_snapshot_hash": "fffbdb7d74c2354caa61841aba2560d9a1726f9effcb71bd2b447beede94ac6c",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "e6afc89a-21f8-4aae-b8b5-484f1e63dae5",
+  "snapshot_id": "861e618b-2fae-40ba-abd4-11b4ede7dd5d",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -787,9 +787,12 @@
           },
           {
             "activity_id": "m6-predict-descriptor",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "m6-predict-enum",
@@ -820,8 +823,11 @@
           },
           {
             "activity_id": "m6-registry",
-            "attempts": 0,
-            "best_score": null,
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 0
+            },
             "passed": false
           },
           {
@@ -852,13 +858,13 @@
             "passed": true
           }
         ],
-        "activities_passed": 11,
+        "activities_passed": 12,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 462
+    "xp_total": 467
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
